@@ -1,0 +1,37 @@
+
+html{
+    background-color: #b0cece;
+}
+
+
+.container{
+    display: flex;
+    justify-self: center;
+    align-self: center;
+    margin-top: 110px;
+    flex-wrap: wrap;
+    max-width: 31rem;
+    max-height: 110px;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    padding: 14px;
+    border: 2px solid black;
+}
+
+button{
+    display: flex;
+    justify-self: center;
+    margin-top: 60px;
+    padding: 10px;
+    border-radius: 5px;
+    background-color: rgb(0, 109, 121);
+    color: white;
+}
+
+button:active{
+    background-color: rgb(0, 139, 155);
+}
+
